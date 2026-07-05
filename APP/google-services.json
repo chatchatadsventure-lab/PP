@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "328436045477",
+    "project_id": "notification-se-cf8e6",
+    "storage_bucket": "notification-se-cf8e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328436045477:android:26712f70d2da2a88ee1f4c",
+        "android_client_info": {
+          "package_name": "com.seproject.oldiecare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQB_3pgJJ-jjpT4O588k5inbNH-q1gKxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
